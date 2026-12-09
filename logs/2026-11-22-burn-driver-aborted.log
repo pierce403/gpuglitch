@@ -1,0 +1,132 @@
+burn-driver: FULL AUTO test burn row 304 on 0000:0a:00.0 — 2026-11-22 16:42:29
+cell (321, 197, -78), temp window [390,402] raw, caps: 40 shots / 4 wedge-bounces
+
+========================================================================
+BOUNCE  AC power-cycle (powercycle.sh, 20 s window) + boot wait
+========================================================================
+  [16:42:29] powercycle starting
+confirmed switch.outlet_2_1 is on
+calling turn_off on switch.outlet_2_1
+waiting for switch.outlet_2_1 to be off
+confirmed switch.outlet_2_1 is off
+sleeping 20s...
+calling turn_on on switch.outlet_2_1
+waiting for switch.outlet_2_1 to be on
+confirmed switch.outlet_2_1 is on
+waiting up to 60 s for 192.168.14.134 to answer pings
+confirmed 192.168.14.134 is up (after 27 s)
+powercycle complete
+  [16:43:46] power OK, waiting for ssh
+  ssh up: 16:43:46 up 0 min,  0 users,
+  Pico enumerated
+
+========================================================================
+GATE  patched autoshot.py md5 == 9c967d4b1792abc55a2df755d3344d31
+========================================================================
+9c967d4b1792abc55a2df755d3344d31  /home/user/autoshot.py
+
+========================================================================
+STEP 1  preflight (read-only)
+========================================================================
+pico v: clk=150 MHz  last reset: power-on / external reset  fw=lab-psr1
+pico z: unlocked=False E1=0xc2ea (GPU PWM-VID control (normal))
+  MP2888B reg 0xba = 0x000e  differs from the upstream stock table (0x0019): the patched firmware restores this card's own value
+  MP2888B reg 0xb9 = 0x0039  differs from the upstream stock table (0x0032): the patched firmware restores this card's own value
+  MP2888B reg 0x30 = 0xce64  same as the upstream stock table
+  MP2888B reg 0x31 = 0x1872  differs from the upstream stock table (0x0072): the patched firmware restores this card's own value
+  MP2888B reg 0x32 = 0x7f81  same as the upstream stock table
+  MP2888B reg 0x45 = 0x7018  same as the upstream stock table
+  card profile: ba=000e b9=0039 30=ce64 31=1872 32=7f81 45=7018
+  VOUT_MIN 0x1f = 0x0030 (~300.0 mV at 6.25 mV per code)
+  VOUT_COMMAND 0x21 = 0x007e (~787.5 mV at 6.25 mV per code)
+  READ_VOUT 0x8b = 0x02bc mV
+  READ_TEMP1 0x8d = 0x015b (raw; 34.7 C if 0.1 C per bit, scale unconfirmed: watch the trend)
+  STATUS_WORD 0x79 = 0x2c00
+card 0000:0a:00.0: 0x10de:0x20c2 driver=pci-stub
+  config dword 0x20c210de, COMMAND 0x0007
+  FUSECTRL 0xe0040000, GFW boot progress 0xff, DSOV 1
+PREFLIGHT OK
+   preflight OK (attempt 1)
+
+--- temp wait: raw in [390, 402] (HIGH/LOW -> adjust the fan) ---
+  [16:43:51] raw 347 -> LOW (fan DOWN)
+  [16:44:07] raw 351 -> LOW (fan DOWN)
+  [16:44:22] raw 355 -> LOW (fan DOWN)
+  [16:44:38] raw 358 -> LOW (fan DOWN)
+  [16:44:53] raw 362 -> LOW (fan DOWN)
+  [16:45:09] raw 366 -> LOW (fan DOWN)
+  [16:45:25] raw 370 -> LOW (fan DOWN)
+  [16:45:40] raw 375 -> LOW (fan DOWN)
+  [16:45:56] raw 378 -> LOW (fan DOWN)
+  [16:46:11] raw 382 -> LOW (fan DOWN)
+  [16:46:27] raw 382 -> LOW (fan DOWN)
+  [16:46:42] raw 382 -> LOW (fan DOWN)
+  [16:46:58] raw 386 -> LOW (fan DOWN)
+  [16:47:13] raw 386 -> LOW (fan DOWN)
+  [16:47:29] raw 386 -> LOW (fan DOWN)
+  [16:47:45] raw 390 -> IN RANGE
+
+--- shot attempt 1/40 ---
+  shot=under dsov=1 crc=85 held=? held_dsov=? snap=? temp=390
+    -> under: refire
+
+--- temp wait: raw in [390, 402] (HIGH/LOW -> adjust the fan) ---
+  [16:48:00] raw 390 -> IN RANGE
+
+--- shot attempt 2/40 ---
+  shot=under dsov=1 crc=85 held=? held_dsov=? snap=? temp=390
+    -> under: refire
+
+--- temp wait: raw in [390, 402] (HIGH/LOW -> adjust the fan) ---
+  [16:48:14] raw 390 -> IN RANGE
+
+--- shot attempt 3/40 ---
+  shot=under dsov=1 crc=85 held=? held_dsov=? snap=? temp=390
+    -> under: refire
+
+--- temp wait: raw in [390, 402] (HIGH/LOW -> adjust the fan) ---
+  [16:48:29] raw 393 -> IN RANGE
+
+--- shot attempt 4/40 ---
+  shot=under dsov=1 crc=85 held=? held_dsov=? snap=? temp=393
+    -> under: refire
+
+--- temp wait: raw in [390, 402] (HIGH/LOW -> adjust the fan) ---
+  [16:48:44] raw 393 -> IN RANGE
+
+--- shot attempt 5/40 ---
+  shot=under dsov=1 crc=85 held=? held_dsov=? snap=? temp=390
+    -> under: refire
+
+--- temp wait: raw in [390, 402] (HIGH/LOW -> adjust the fan) ---
+  [16:48:59] raw 393 -> IN RANGE
+
+--- shot attempt 6/40 ---
+  shot=under dsov=1 crc=85 held=? held_dsov=? snap=? temp=393
+    -> under: refire
+
+--- temp wait: raw in [390, 402] (HIGH/LOW -> adjust the fan) ---
+  [16:49:13] raw 393 -> IN RANGE
+
+--- shot attempt 7/40 ---
+  shot=goldilocks dsov=0 crc=85 held=True held_dsov=0 snap=0 temp=393
+*** GOLDILOCKS HELD (attempt 7) — proceeding to gates ***
+
+========================================================================
+STEP 4  verify held state (record + live read)
+========================================================================
+   held_dsov = 0 (latch survived revert+restore)
+   inline snap OK ->   saved vfi-snaps/20261122T164922-goldilocks-20261122T164922.json (0600; keep it private)
+restore True
+DSOV 0x0
+CRC 0x55
+CTRL 0xe0040000
+GFW 0xff
+   live DSOV = 0
+
+========================================================================
+STEP 5  ffcalc verify (live re-capture: UUID + fingerprint)
+========================================================================
+OK: plan /home/user/ffcalc-ship/cmp170hx-ffcalc/plans/<UUID>-20261121.burn.json belongs to card GPU-<UUID> (bdf 0000:0a:00.0, fingerprint <FINGERPRINT>)
+FAIL: ff rows readout missing (265 of 265 FF rows unknown): row occupancy and old values cannot be verified -- how to fix: read all 512 physical fuse rows while the card is idle (fuse macro CMD_READ, e.g. the GA100VFI method from kate's blog), save them as a rows file (one '<row> <value>' pair per line, decimal or 0x hex, unburnt rows listed as 0, '#' comments ok), then merge it into the card dump: python -m ffcalc mergeff cards/<uuid>.json ffrows.txt -- and regenerate the plan (ffcalc gen / ffcalc scan).
+!! ffcalc verify FAILED (rc=1) — NOT clear to burn
