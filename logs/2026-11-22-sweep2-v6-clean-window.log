@@ -1,0 +1,38 @@
+
+[22:05:31] sweep2 v6: init-edge t_dip walk -- card cycling after the last park pulse
+[22:05:31] stage: v_dip [375, 381] x t_dip [57, 58, 59, 60, 61] (s1 [-60, -59, -58, -57, -56]), 3 shots/cell @ (386, 400)
+[22:05:32] boot ledger 28/450 shots, 0/150 lost
+[22:05:32] baseline (no shot): dsov=0x100002 crc=0x77 ctrl=0xe0040000
+[22:05:32] 
+[22:05:32] == stage 1: init-edge walk, v_dip [375, 381] x t_dip [57, 58, 59, 60, 61] ==
+[22:05:32] temp 382 LOW [386,400] -> adjust fan, waiting
+[22:05:47] temp 382 LOW [386,400] -> adjust fan, waiting
+[22:06:03] --- shot 1/120 {'v': 375, 'pw': 198, 't_dip': 57, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150} temp 390: g 375 57 750 -20 0 0 0 1 198 150 117 0 ---
+[22:06:03] raw window: dsov=0x01 crc=0x55 ctrl=0xe0040000
+[22:06:03] under (dsov=1) at {'v': 375, 'pw': 198, 't_dip': 57, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150}
+[22:06:05] --- shot 2/120 {'v': 375, 'pw': 198, 't_dip': 57, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150} temp 390: g 375 57 750 -20 0 0 0 1 198 150 117 0 ---
+[22:06:06] raw window: dsov=0x01 crc=0x55 ctrl=0xe0040000
+[22:06:06] under (dsov=1) at {'v': 375, 'pw': 198, 't_dip': 57, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150}
+[22:06:08] --- shot 3/120 {'v': 375, 'pw': 198, 't_dip': 57, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150} temp 390: g 375 57 750 -20 0 0 0 1 198 150 117 0 ---
+[22:06:08] raw window: dsov=0x01 crc=0x55 ctrl=0xe0040000
+[22:06:08] under (dsov=1) at {'v': 375, 'pw': 198, 't_dip': 57, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150}
+[22:06:11] --- shot 4/120 {'v': 375, 'pw': 198, 't_dip': 58, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150} temp 390: g 375 58 750 -20 0 0 0 1 198 150 117 0 ---
+[22:06:11] raw window: dsov=0x01 crc=0x55 ctrl=0xe0040000
+[22:06:11] under (dsov=1) at {'v': 375, 'pw': 198, 't_dip': 58, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150}
+[22:06:13] --- shot 5/120 {'v': 375, 'pw': 198, 't_dip': 58, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150} temp 393: g 375 58 750 -20 0 0 0 1 198 150 117 0 ---
+[22:06:14] raw window: dsov=0x01 crc=0x55 ctrl=0xe0040000
+[22:06:14] under (dsov=1) at {'v': 375, 'pw': 198, 't_dip': 58, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150}
+[22:06:16] --- shot 6/120 {'v': 375, 'pw': 198, 't_dip': 58, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150} temp 393: g 375 58 750 -20 0 0 0 1 198 150 117 0 ---
+[22:06:16] raw window: dsov=0x01 crc=0x55 ctrl=0xe0040000
+[22:06:16] under (dsov=1) at {'v': 375, 'pw': 198, 't_dip': 58, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150}
+[22:06:19] --- shot 7/120 {'v': 375, 'pw': 198, 't_dip': 59, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150} temp 397: g 375 59 750 -20 0 0 0 1 198 150 117 0 ---
+[22:06:19] raw window: dsov=0x00 crc=0x55 ctrl=0xe0040000
+[22:06:19] *** CLEAN WINDOW (dsov=0 crc=0x55) at {'v': 375, 'pw': 198, 't_dip': 59, 'restore': 750, 'fast': 0, 'pulses': 1, 'gap': 150}, shot 7, temp 397 ***
+[22:06:19] window status: {'PMC_BOOT_0': '0x170000a1', 'FUSECTRL': '0xe0040000', 'FUSEADDR': '0x1fb', 'FUSEDATA': '0x0', 'FUSEDEBUG': '0x0', 'CRC_STATUS': '0x55', 'EFP_STATUS': '0x0', 'DSOV_STATUS': '0x0', 'SBFE_SHADOW': '0x0', 'WDATA_WR_SECURE': '0x1'}
+[22:06:19] burn write window: CLOSED
+[22:06:19] snap rc=0   saved vfi-snaps/20261122T220619-sweep2-clean-20261122T220619.json (0600; keep it private)
+[22:06:19] 
+[22:06:19] == summary: 7 shots, markers=[] ==
+[22:06:19] STATE HELD: rail under PMBus control at stock, window latch preserved.
+[22:06:19] Read it now, decide the burn (owner OK). Do NOT park/reboot from this state.
+[22:06:19] exit 0
